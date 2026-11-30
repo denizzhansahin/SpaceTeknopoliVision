@@ -94,11 +94,13 @@
 
 > **Scientific Transparency:** Through **v3**, **Object Detection** is officially verified across `100` unseen field images (`seed=42`, `4,010` GT objects), ONNX 4T/16T CPU inference, `2×2` tiling ablation, and physical Raspberry Pi 5 on-device training & inference. Instance segmentation, spatial robotic intelligence (`SpatialSession`, SLAM, Vision-RAG), `TFC/TSC`, monocular depth, OCR, anomaly detection, open-vocabulary, pose, and optional read-only `mcp/` bridge are openly shared as **Community Preview**.
 
-| Model | Deploy Size | Test `mAP@50` | `F1` (`conf=0.25`) | Dense Canopy Recall (`≥15 GT`) | Zero-Det Failures | Isolated CPU FPS | GPU Power |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **STVNet-Nano v3 (KD)** | **`2.18 MB`** | `0.6374` | **`0.5282`** | **`61.4%`** | **`0 / 100`** | **`31.99 FPS`** | **`17.62 W`** |
-| **STVNet-Small v3** | `7.50 MB` | `0.6373` | `0.4687` | `39.8%` | `1 / 100` | `6.43 FPS` | `22.84 W` |
-| **STVNet-Nano v3 (Pi 5 Train)** | **`2.18 MB`** | `0.5621` | `0.4227` | `46.9%` | **`0 / 100`** | **`31.99 FPS`** | **`17.62 W`** |
+| Model | Params | Deploy `.stvm` | Test `mAP@50` | `mAP@50-95` | `F1` (`conf=0.25`) | Dense Recall (`≥15 GT`) | Zero-Det Failures | Isolated CPU FPS | GPU Power |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **STVNet-Nano v3 (KD)** | `1.13M` | **`2.18 MB`** | **`0.6374`** | `0.3308` | **`0.5282`** | **`61.4%`** | **`0 / 100`** | **`31.99 FPS`** | `17.62 W` |
+| **STVNet-Small v3** | `3.92M` | `7.50 MB` | `0.6373` *(ONNX INT8: `0.6545`)* | **`0.3568`** | `0.4687` | `39.8%` | **`0 / 100`** | `6.43 FPS` | `44.89 W` |
+| **STVNet-Nano v3 (Pi 5 20-Ep)** | `1.13M` | **`2.18 MB`** | `0.2851` *(ONNX 416: `0.3160`)* | `0.1238` | `0.4157` | `49.7%` | **`0 / 100`** | `28.68 FPS` | **`16.12 W`** |
+| **STVNet-Small v2** | `6.24M` | `12.09 MB` | `0.3837` | `0.1844` | `0.4866` | `53.8%` | **`0 / 100`** | `4.65 FPS` | `56.57 W` |
+| **STVNet-Nano v2** | `1.04M` | **`2.10 MB`** | `0.2221` | `0.1028` | `0.3866` | `34.3%` | **`0 / 100`** | `15.85 FPS` | `35.20 W` |
 
 - 🍓 **Physical Raspberry Pi 5 On-Device Training:** `20` epochs completed directly on ARM Cortex-A76 CPU in **`2.35 hours`** under **`~0.86 GB`** peak RAM (`ActiveMemoryGovernor` + step-level resume).
 - ⚡ **Edge ONNX Throughput:** **`42.69 FPS`** (`23.4 ms`, 4-thread FP32 @ 640 server-edge) · **`23.89 FPS`** ONNX on Pi 5 · **`11.81 FPS`** live `.stvm` video on Pi 5.
