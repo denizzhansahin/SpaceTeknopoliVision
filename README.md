@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-STV--PRAL_v2-E11D48?style=flat-square" alt="License" /></a>
-  <a href="https://zenodo.org/records/24698675"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24698675-0072B2?style=flat-square" alt="Zenodo DOI" /></a>
+  <a href="https://doi.org/10.5281/zenodo.24698675"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24698675.svg" alt="DOI" /></a>
   <a href="#-5-pillar-sovereign-architecture"><img src="https://img.shields.io/badge/CORE-C++20_NEON_%2F_AVX2-0EA5E9?style=flat-square" alt="C++20" /></a>
   <a href="#-verified-stv-net-v3-performance-highlights"><img src="https://img.shields.io/badge/TESTS-813_Passing-10B981?style=flat-square" alt="Tests" /></a>
   <a href="#-visual-field-showcase--diagnostics"><img src="https://img.shields.io/badge/HARDWARE-Raspberry_Pi_5_Verified-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white" alt="Pi 5" /></a>
@@ -203,3 +203,22 @@ See [`LICENSE`](LICENSE) for full official English and Turkish terms.
 **Author:** Denizhan Şahin ([denizhansahin.com](https://www.denizhansahin.com)) · **Email:** `denizhan@linksphere.tr` · `mobilhaber2025@gmail.com`
 
 </div>
+
+---
+
+## 📚 Citation (Zenodo DOI)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24698675.svg)](https://doi.org/10.5281/zenodo.24698675)
+
+```bibtex
+@misc{sahin2026spaceteknopolivision,
+  author    = {Denizhan {\c{S}}ahin},
+  title     = {SpaceTeknopoliVision v3 ("Reka Ni{\v{s}}ava"): A Sovereign C++20 and PyTorch Computer Vision Ecosystem},
+  year      = {2026},
+  month     = dec,
+  version   = {v3.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24698675},
+  url       = {https://doi.org/10.5281/zenodo.24698675}
+}
+```
