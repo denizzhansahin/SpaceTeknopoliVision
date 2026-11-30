@@ -23,7 +23,7 @@
 </p>
 
 <p>
-  <strong>SpaceTeknopoliVision (STV v3)</strong> is an end-to-end computer vision platform engineered from scratch in <strong>C++20</strong> and <strong>PyTorch</strong> with <strong>zero external classic vision library dependencies</strong> — built for physical <strong>Raspberry Pi 5</strong> edge hardware, dense agricultural canopies, and encrypted <code>.stvm</code> deployment.
+  <strong>SpaceTeknopoliVision v3 ("Reka Nišava")</strong> is a sovereign, multi-platform computer vision ecosystem engineered from scratch in <strong>C++20</strong> and <strong>PyTorch</strong> with <strong>zero external classic vision library dependencies</strong> — scaling from NVIDIA RTX workstations and multi-core Linux/Windows/macOS x86 servers to physical <strong>Raspberry Pi 5</strong> and embedded ARM64 hardware. Named <em>Reka Nišava</em> after the Nišava River in Niš, Serbia, where the core engine was written.
 </p>
 
 <p>
@@ -46,9 +46,9 @@
 | Pillar | Layer | Core Capabilities |
 | :--- | :--- | :--- |
 | **🟦 STV** | Unified Ecosystem | End-to-end C++20 + PyTorch training, export, security, and edge runtime (`31+` CLI commands · `813` passing tests) |
-| **🟪 STV-Net** | Neural Architecture (`v2 → v3`) | `RepConv` / `DWRepBlock` algebraic `fuse()`, lossless `SPDConvP2ToP3` small-object slicing, `STVBiFPNLite`, NMS-Free `DualAssignHead` (`o2o`), `CWD + Logit/DFL` knowledge distillation |
+| **🟪 STV-Net** | Dual-Gen Neural Zoo (`v2` & `v3 "Reka Nišava"`) | **`v3` ("Reka Nišava"):** `RepConv` / `DWRepBlock` algebraic `fuse()`, lossless `SPDConvP2ToP3`, `STVBiFPNLite`, NMS-Free `DualAssignHead` (`o2o`), `CWD + Logit/DFL` KD · **`v2` (Hybrid Neuro-Transformer):** `2D-RoPE` + `O(N) FocusedLinearAttention`, `GlobalTransformer (Pre-RMSNorm + SwiGLU)`, `MS-Deformable Cross-Attention + CDN`, `CoordinateAttention2d`, Transformer QKV/FFN `LoRA` |
 | **🟩 STV-CV** | Native Vision Engine | `42` deterministic C++20 operators (`stv.cv.*.v1`) across 6 canonical domains (Geometry, Filtering, Segmentation, Color, Motion, PDE/Spectral) |
-| **🩵 FusedISP** | SIMD Preprocessing | Single-pass ARM NEON / x86 AVX2 resize + letterbox + normalize (`~0.46 ms` for `1080p → 640p`), `64-byte` aligned `ArenaPool`, zero-copy `DLPack`, live RSS `MemoryGatekeeper` |
+| **🩵 FusedISP** | Cross-Platform SIMD & Memory | Single-pass ARM NEON / x86 AVX2 resize + letterbox + normalize (`~0.46 ms` for `1080p → 640p`), `64-byte` `ArenaPool`, zero-copy `DLPack`, cross-platform `MemoryGatekeeper` (macOS `mach_task_self`, Linux `/proc/self/statm` & `malloc_trim`, Windows `GetProcessMemoryInfo`) |
 | **🟧 `.stvm`** | Encrypted Edge Format | `128-byte` header zero-copy `mmap` container (`FP16: 2.18 MB`, `INT8: 1.38 MB`) + optional `AES-256-GCM AEAD` weight encryption |
 
 ---
@@ -102,12 +102,12 @@
 | **STVNet-Small v2** | `6.24M` | `12.09 MB` | `0.3837` | `0.1844` | `0.4866` | `53.8%` | **`0 / 100`** | `4.65 FPS` | `56.57 W` |
 | **STVNet-Nano v2** | `1.04M` | **`2.10 MB`** | `0.2221` | `0.1028` | `0.3866` | `34.3%` | **`0 / 100`** | `15.85 FPS` | `35.20 W` |
 
-- 🍓 **Physical Raspberry Pi 5 On-Device Training:** `20` epochs completed directly on ARM Cortex-A76 CPU in **`2.35 hours`** under **`~0.86 GB`** peak RAM (`ActiveMemoryGovernor` + step-level resume).
-- ⚡ **Edge ONNX Throughput:** **`42.69 FPS`** (`23.4 ms`, 4-thread FP32 @ 640 server-edge) · **`23.89 FPS`** ONNX on Pi 5 · **`11.81 FPS`** live `.stvm` video on Pi 5.
+- 🖥️ **Multi-Platform Hardware Scaling:** **`54.54 FPS`** on NVIDIA RTX A5000 (`17.62 W`, `54.5 MB` peak VRAM) · **`52.64 FPS`** on 16-thread x86 ONNX · **`42.69 FPS`** on 4-thread edge CPU · **`23.89 FPS`** ONNX & **`11.81 FPS`** `.stvm` video on physical Raspberry Pi 5 (`20`-epoch on-device CPU training in **`2.35 hours`** under **`~0.86 GB`** RAM).
+- 🧠 **9-Variant Model Family (`Reka Nišava` v3 + Hybrid Neuro-Transformer v2):** `Nano v3` (`1.13M` deploy / `2.39M` train), `Small v3` (`3.92M` / `7.31M`), `Medium v3` (`~8.6M`), and Transformer `Nano v2` (`1.045M`) through `XLarge v2` (`62.90M`, `500` dynamic queries, `6`-layer MS-Deformable Decoder + Transformer LoRA).
 
 ---
 
-## ⚡ Quick Start & Installation
+## ⚡ Quick Start & Practical Usage (Linux · Windows · macOS)
 
 <details open>
 <summary><strong>🐍 Python SDK (`stv_net`) + Pretrained Weights from Hugging Face</strong></summary>
