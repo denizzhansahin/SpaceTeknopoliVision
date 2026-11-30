@@ -1,0 +1,57 @@
+# MCP Tools Allowlist Policy (§6.4, §6.10)
+# All tools default to read-only. Actuator / physical movement tools are strictly forbidden.
+
+tools:
+  stv.get_health:
+    enabled: true
+    read_only: true
+    description: "Inspect runtime, device, and model readiness."
+
+  stv.list_streams:
+    enabled: true
+    read_only: true
+    description: "List available stream metadata without binary frame payload."
+
+  stv.get_latest_result:
+    enabled: true
+    read_only: true
+    description: "Retrieve latest structured STVResult for an authorized stream."
+    max_payload_kb: 512
+    allow_raw_frames: false
+
+  stv.search_entities:
+    enabled: true
+    read_only: true
+    description: "Search entity memory and observations via Qdrant/adapter."
+    max_limit: 100
+    default_limit: 20
+
+  stv.get_entity_history:
+    enabled: true
+    read_only: true
+    description: "Retrieve temporal observations and spatial events for an entity."
+    max_limit: 100
+    default_limit: 20
+
+  stv.get_map:
+    enabled: true
+    read_only: true
+    description: "Retrieve map metadata and export reference. Inline point cloud forbidden."
+
+  stv.get_events:
+    enabled: true
+    read_only: true
+    description: "List timestamped spatial events with optional filtering."
+    max_limit: 200
+
+  stv.get_artifact:
+    enabled: true
+    read_only: true
+    description: "Retrieve authorized artifact under stv:// scheme."
+    allowed_schemes: ["stv://"]
+
+  stv.propose_task:
+    enabled: true
+    read_only: true
+    description: "Generate a structured task proposal ONLY. Actuator commands strictly forbidden."
+    actuator_execution: false

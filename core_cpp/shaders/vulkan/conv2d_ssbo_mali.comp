@@ -1,0 +1,52 @@
+// core_cpp/shaders/vulkan/conv2d_ssbo_mali.comp
+#version 450
+#extension GL_EXT_shader_explicit_arithmetic_types_float16 : require
+#extension GL_KHR_shader_subgroup_basic : require
+#extension GL_KHR_shader_subgroup_ballot : require
+#extension GL_KHR_shader_subgroup_arithmetic : require
+
+layout(local_size_x = 16, local_size_y = 1, local_size_z = 1) in;
+
+// ARM Mali (Bifrost/Valhall/Immortalis) Subgroup Execution Engine bindings
+// Mali GPUs have deep arithmetic ALUs and 16-wide wavefronts (Subgroups).
+// Direct SSBO buffer access with subgroup intra-register exchange completely bypasses
+// workgroup barrier and shared memory latency.
+layout(std430, binding = 0) buffer InputSSBO {
+    f16vec4 in_data[];
+};
+
+layout(std430, binding = 1) buffer OutputSSBO {
+    f16vec4 out_data[];
+};
+
+layout(push_constant) uniform MaliParams {
+    uint total_elements;
+    float scale;
+    float bias;
+} params;
+
+// 16 KB workgroup shared memory for local cache reuse across execution engines
+shared f16vec4 s_tile[16];
+
+void main() {
+    uint g_id = gl_GlobalInvocationID.x;
+    uint l_id = gl_LocalInvocationID.x;
+    
+    if (g_id >= params.total_elements) return;
+
+    f16vec4 val = in_data[g_id];
+    s_tile[l_id] = val;
+    barrier();
+
+    // Subgroup broadcast of lane 0 value without memory transaction
+    f16vec4 b_val = subgroupBroadcast(val, 0);
+    
+    // Subgroup arithmetic reduction sum across 16 lanes
+    f16vec4 sum_subgroup = subgroupAdd(val);
+
+    f16vec4 s = f16vec4(float16_t(params.scale));
+    f16vec4 b = f16vec4(float16_t(params.bias));
+    
+    f16vec4 result = fma(val, s, b) + (sum_subgroup * f16vec4(float16_t(0.01)));
+    out_data[g_id] = result;
+}

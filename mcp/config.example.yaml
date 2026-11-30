@@ -1,0 +1,35 @@
+# SpaceTeknopoliVision (STV) - Model Context Protocol (MCP) Configuration Example
+# Conforms to Master Plan (21 October 2026) Section 6.6
+
+stv:
+  base_url: "http://127.0.0.1:8765"
+  timeout_seconds: 5
+  default_stream: "camera-front"
+  allow_raw_frames: false
+  allowed_artifact_schemes: ["stv://"]
+
+ollama:
+  base_url: "http://127.0.0.1:11434"
+  chat_model: "gemma4:e4b"
+  embedding_model: "embeddinggemma"
+  request_timeout_seconds: 60
+  keep_alive: "5m"
+
+qdrant:
+  url: "http://127.0.0.1:6333"
+  collection_events: "stv_events_v1"
+  collection_text_memory: "stv_text_memory_v1"
+  vector_dimension: 768
+  metric: "Cosine"
+  # API key environment variable ile verilir; dosyaya yazılmaz.
+  api_key_env: "QDRANT_API_KEY"
+
+security:
+  bind_host: "127.0.0.1"
+  bind_port: 8780
+  mode: "read_only"
+  require_confirmation_for_actions: true
+  expose_images_to_llm: false
+  allow_network_clients: false
+  max_results: 20
+  allowed_tenants: ["default-tenant", "team-a", "team-b"]

@@ -1,0 +1,108 @@
+SpaceTeknopoliVision Custom Non-Commercial & Academic-Publication-Restricted License (STV-PRAL v2)
+Copyright (c) 2026 Denizhan Şahin. All Rights Reserved.
+Official Portal: https://vision.linksphere.tr | Author: https://www.denizhansahin.com
+
+================================================================================
+ENGLISH VERSION (OFFICIAL TERMS)
+================================================================================
+
+1. OWNERSHIP & INTELLECTUAL PROPERTY
+All material, moral, intellectual, industrial, copyright, and proprietary rights
+in SpaceTeknopoliVision (STV), including its C++20 core, STV-CV engine, STV-Net
+architectures, source code, trained model weights (.stvm / .onnx / .pt), Gradio
+Space application, documentation, and curated dataset compilation (collectively,
+the "Work"), belong exclusively to Denizhan Şahin.
+
+2. PERMITTED USES (FREE WITHOUT PRIOR WRITTEN PERMISSION)
+Permission is hereby granted, free of charge, to any individual, student, or
+hobbyist to use, copy, and modify the Work strictly for:
+  a) Personal, non-commercial learning and private experimentation.
+  b) Non-commercial student projects, university coursework, homework, and
+     personal non-commercial portfolios.
+
+All permitted uses MUST preserve this copyright and license notice and provide
+clear, visible attribution to Denizhan Şahin (https://www.denizhansahin.com and
+https://vision.linksphere.tr).
+
+3. RESTRICTED USES (EXPLICIT PRIOR WRITTEN PERMISSION REQUIRED)
+Explicit prior written permission signed by the copyright holder (Denizhan Şahin)
+is STRICTLY REQUIRED for ANY of the following activities:
+  a) Commercial Use: Any commercial use, commercial distribution, sale,
+     sublicensing, paid SaaS/API hosting, integration into commercial or
+     closed-source products/services, OEM hardware deployment, or enterprise/
+     defense contracts.
+  b) Academic & Scientific Publications: Using the Work, its source code, model
+     weights, benchmark outputs, or curated dataset compilation to author,
+     submit, present, or publish academic papers, journal articles, theses,
+     dissertations, conference proceedings, technical reports, or preprints
+     (including arXiv, IEEE, Springer, Elsevier, ACM, or similar venues).
+
+4. UPSTREAM DATASET ATTRIBUTION NOTICE
+Where this Work includes curated compilations derived from third-party open
+datasets (such as Roboflow Universe or Pexels), original upstream assets remain
+subject to their respective original licenses and attributions. The restrictions
+in Section 3 apply strictly to Denizhan Şahin's original source code, trained
+weights, annotations, cleaning, hard-negative additions, and compilation rights.
+
+5. GOVERNING LAW & JURISDICTION (REPUBLIC OF TÜRKİYE)
+This License and any dispute, controversy, or claim arising out of or relating
+to this License or the Work shall be governed by and construed in accordance
+with the laws of the Republic of Türkiye, without regard to conflict-of-law
+principles. In the event of any dispute, the Licensor (Denizhan Şahin) reserves
+primary priority and exclusive jurisdiction before the Courts and Execution
+Offices of the Republic of Türkiye (Türkiye Cumhuriyeti Devleti Mahkemeleri ve
+İcra Daireleri).
+
+6. CONTACT FOR PERMISSIONS & LICENSING
+For commercial licensing, OEM agreements, or academic publication permissions:
+  - Copyright Holder: Denizhan Şahin
+  - Email (Primary): denizhan@linksphere.tr
+  - Email (Secondary): mobilhaber@gmail.com
+  - X (Fast Contact): https://x.com/spaceteknopoli
+  - Official Website: https://vision.linksphere.tr
+  - Author Website: https://www.denizhansahin.com
+
+7. NO WARRANTY & LIMITATION OF LIABILITY
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR OR
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM OR IN CONNECTION WITH THE WORK.
+
+================================================================================
+TÜRKÇE YASAL BİLDİRİM VE HAK SAHİPLİĞİ BEYANI
+================================================================================
+
+1. HAK SAHİPLİĞİ VE MÜLKİYET:
+   SpaceTeknopoliVision (STV) projesinin C++20 çekirdeği, STV-CV motoru, STV-Net
+   mimarileri, kaynak kodları, eğitilmiş model ağırlıkları, Space uygulaması,
+   dokümantasyonu ve küratörlü veri seti derlemesi üzerindeki tüm maddi, manevi,
+   fikri, sınai, telif ve mülkiyet hakları münhasıran Denizhan Şahin'e aittir.
+
+2. İZİN VERİLEN KULLANIM ALANLARI (ÜCRETSİZ VE ÖN İZİN GEREKTİRMEZ):
+   Bu eser; yalnızca ticari olmayan bireysel öğrenme, hobi denemeleri, öğrenci
+   ödevleri, ders projeleri ve kişisel portfolyo çalışmaları kapsamında, eser
+   sahibi "Denizhan Şahin" (https://www.denizhansahin.com ve
+   https://vision.linksphere.tr) açıkça atıf yapılmak kaydıyla ücretsiz olarak
+   kullanılabilir.
+
+3. YAZILI İZİN GEREKTİREN KISITLI KULLANIMLAR:
+   Hak sahibi Denizhan Şahin'in önceden verilmiş açık ve yazılı izni olmaksızın:
+   a) Ticari Kullanım: Eserin ticari ürünlere/hizmetlere entegre edilmesi,
+      satılması, ücretli SaaS/API olarak sunulması, OEM cihazlarda ticari
+      dağıtımı veya kurumsal/savunma sözleşmelerinde kullanılması yasaktır.
+   b) Akademik ve Bilimsel Yayın Üretimi: Eserin, model ağırlıklarının,
+      benchmark çıktılarının veya küratörlü veri seti derlemesinin kullanılarak
+      akademik makale, tez, konferans bildirisi, teknik rapor veya ön baskı
+      (arXiv, IEEE, Springer, Elsevier vb.) hazırlanması ve yayımlanması ön
+      yazılı izne tabidir.
+
+4. YETKİLİ HUKUK VE MAHKEME (TÜRKİYE CUMHURİYETİ DEVLETİ):
+   İşbu lisans ve bu lisanstan veya eserden doğabilecek her türlü uyuşmazlık
+   Türkiye Cumhuriyeti Devleti kanunlarına tabidir. Uyuşmazlık halinde hak
+   sahibi (Denizhan Şahin) öncelikli ve yetkili yargı mercii olarak Türkiye
+   Cumhuriyeti Devleti Mahkemeleri ve İcra Dairelerini kullanacaktır.
+
+5. İZİN VE İLETİŞİM:
+   E-posta: denizhan@linksphere.tr | mobilhaber@gmail.com
+   X: https://x.com/spaceteknopoli | Web: https://vision.linksphere.tr

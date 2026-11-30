@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spaceteknopolivision-mcp"
+version = "1.0.0"
+description = "SpaceTeknopoliVision (STV) - Model Context Protocol (MCP) Read-Only Vision Bridge with Ollama & Qdrant"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary / STV License" }
+authors = [
+    { name = "SpaceTeknopoliVision AI Team" }
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "httpx>=0.24.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+official-mcp = [
+    "mcp>=1.0.0",
+]
+qdrant = [
+    "qdrant-client>=1.7.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.21.0",
+]
+
+[project.scripts]
+stv-mcp = "mcp.server:main"

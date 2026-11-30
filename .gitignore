@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# C++ / CMake
+cmake-build-*/
+*.o
+*.so
+*.dylib
+*.a
+
+# Models & Runs
+runs/
+weights/*.pt
+weights/*.onnx
+weights/*.stvm
+*.stvm
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

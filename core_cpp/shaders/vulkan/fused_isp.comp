@@ -1,0 +1,49 @@
+// core_cpp/shaders/vulkan/fused_isp.comp
+#version 450
+#extension GL_EXT_shader_16bit_storage : enable
+#extension GL_EXT_shader_explicit_arithmetic_types_float16 : enable
+
+layout(local_size_x = 16, local_size_y = 16, local_size_z = 1) in;
+
+// Adreno & Mali donanım doku önbelleği (L1 Texture Cache) üzerinden kaynak görüntü
+layout(binding = 0) uniform sampler2D uSourceImage;
+
+// NC4HW4 (RGBA16F) formatında çıkış tensörü (İlk katman doğrudan buradan okur)
+layout(binding = 1, rgba16f) uniform writeonly image2D uDestTensor;
+
+layout(push_constant) uniform PushConstants {
+    int net_w;
+    int net_h;
+    int pad_x;
+    int pad_y;
+    int new_w;
+    int new_h;
+    float inv_scale_norm_x; // 1.0 / (new_w)
+    float inv_scale_norm_y; // 1.0 / (new_h)
+    vec4 gamma_rgb;         // (1 / std_r, 1 / std_g, 1 / std_b, 0.0)
+    vec4 delta_rgb;         // (-mean_r / std_r, -mean_g / std_g, -mean_b / std_b, 0.0)
+    vec4 pad_val_rgb;       // Letterbox dolgu sabiti
+} pc;
+
+void main() {
+    ivec2 dst_coord = ivec2(gl_GlobalInvocationID.xy);
+    if (dst_coord.x >= pc.net_w || dst_coord.y >= pc.net_h) return;
+
+    // Letterbox dolgu bölgesi kontrolü
+    if (dst_coord.x < pc.pad_x || dst_coord.x >= (pc.pad_x + pc.new_w) ||
+        dst_coord.y < pc.pad_y || dst_coord.y >= (pc.pad_y + pc.new_h)) {
+        imageStore(uDestTensor, dst_coord, pc.pad_val_rgb);
+        return;
+    }
+
+    // Merkez hizalı normalize kaynak koordinatları [0.0, 1.0]
+    // Donanım sampler2D birimi Bilinear enterpolasyonu 0 saat vuruşu ek maliyetle donanımda yapar!
+    float u = (float(dst_coord.x - pc.pad_x) + 0.5) * pc.inv_scale_norm_x;
+    float v = (float(dst_coord.y - pc.pad_y) + 0.5) * pc.inv_scale_norm_y;
+
+    vec4 tex_rgb = textureLod(uSourceImage, vec2(u, v), 0.0);
+    vec4 norm_out = fma(tex_rgb, pc.gamma_rgb, pc.delta_rgb);
+    norm_out.a = 0.0; // 4. kanal (NC4HW4 hizalaması için sıfır)
+
+    imageStore(uDestTensor, dst_coord, norm_out);
+}

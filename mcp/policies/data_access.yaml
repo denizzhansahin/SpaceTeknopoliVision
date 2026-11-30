@@ -1,0 +1,22 @@
+# Data Access Control List (ACL) Policy (§6.7, §6.10)
+# Multi-tenant and stream-level filtering enforced at server side.
+
+tenants:
+  default-tenant:
+    allowed_streams: ["camera-front", "cam0", "stream-synthetic"]
+    privacy_levels: ["public", "internal"]
+    max_history_days: 30
+  team-a:
+    allowed_streams: ["camera-front", "cam0", "robot-head-cam"]
+    privacy_levels: ["public", "internal", "restricted"]
+    max_history_days: 90
+  team-b:
+    allowed_streams: ["cam1", "conveyor-cam"]
+    privacy_levels: ["public", "internal"]
+    max_history_days: 14
+
+global:
+  allow_anonymous: false
+  default_tenant: "default-tenant"
+  audit_logging: true
+  mask_pii_in_logs: true

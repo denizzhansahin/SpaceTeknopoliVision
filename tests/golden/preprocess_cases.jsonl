@@ -1,0 +1,10 @@
+{"case_id": "vga_to_640", "src_hw": [480, 640], "target_hw": [640, 640], "expected_pad_ltrb": [0, 80, 0, 80], "expected_scale_xy": [1.0, 1.0]}
+{"case_id": "hd_to_640", "src_hw": [1080, 1920], "target_hw": [640, 640], "expected_pad_ltrb": [0, 140, 0, 140], "expected_scale_xy": [0.3333333333333333, 0.3333333333333333]}
+{"case_id": "vertical_pano", "src_hw": [1200, 200], "target_hw": [640, 640], "expected_pad_ltrb": [266, 0, 267, 0], "expected_scale_xy": [0.535, 0.5333333333333333]}
+{"case_id": "horizontal_banner", "src_hw": [300, 1600], "target_hw": [640, 640], "expected_pad_ltrb": [0, 260, 0, 260], "expected_scale_xy": [0.4, 0.4]}
+{"case_id": "odd_dims", "src_hw": [479, 639], "target_hw": [640, 640], "expected_pad_ltrb": [0, 80, 0, 80], "expected_scale_xy": [1.001564945226917, 1.0020876826722338]}
+{"case_id": "tiny_icon", "src_hw": [32, 32], "target_hw": [640, 640], "expected_pad_ltrb": [0, 0, 0, 0], "expected_scale_xy": [20.0, 20.0]}
+{"case_id": "field_4k_to_1024", "src_hw": [2160, 3840], "target_hw": [1024, 1024], "expected_pad_ltrb": [0, 224, 0, 224], "expected_scale_xy": [0.26666666666666666, 0.26666666666666666]}
+{"case_id": "square_512_to_640", "src_hw": [512, 512], "target_hw": [640, 640], "expected_pad_ltrb": [0, 0, 0, 0], "expected_scale_xy": [1.25, 1.25]}
+{"case_id": "drone_ultrawide", "src_hw": [1080, 2560], "target_hw": [640, 640], "expected_pad_ltrb": [0, 185, 0, 185], "expected_scale_xy": [0.25, 0.25]}
+{"case_id": "single_pixel", "src_hw": [1, 1], "target_hw": [640, 640], "expected_pad_ltrb": [0, 0, 0, 0], "expected_scale_xy": [640.0, 640.0]}

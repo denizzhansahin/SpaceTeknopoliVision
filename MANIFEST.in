@@ -1,0 +1,16 @@
+include README.md
+include LICENSE
+include pyproject.toml
+include setup.py
+include requirements.txt
+include requirements-edge.txt
+include STVNET_V3_GUIDE.md
+include KULLANIM_KILAVUZU.MD
+include OTHER_VE_PARAMETRE_REHBERI.MD
+recursive-include core_cpp *.hpp *.cpp
+prune build
+prune runs
+prune checkpoints
+prune tests
+prune __pycache__
+global-exclude *.pyc *.pyo *.o *.obj *.tmp *.bak .DS_Store

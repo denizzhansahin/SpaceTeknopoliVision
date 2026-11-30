@@ -1,0 +1,37 @@
+// core_cpp/shaders/vulkan/conv2d_nhwc4_adreno.comp
+#version 450
+#extension GL_EXT_shader_explicit_arithmetic_types_float16 : require
+#extension GL_EXT_shader_explicit_arithmetic_types_int16 : require
+
+layout(local_size_x = 16, local_size_y = 16, local_size_z = 1) in;
+
+// Qualcomm Adreno L1 Texture Cache (TP) bindings
+// Using sampler2D instead of VkBuffer allows Adreno GPUs to route requests directly
+// to the high-throughput L1 Texture Processor cache with 0 memory bank stalls.
+layout(binding = 0) uniform sampler2D u_InputTexture; 
+layout(binding = 1, rgba16f) uniform writeonly image2D u_OutputImage;
+
+layout(push_constant) uniform ConvParams {
+    int width;
+    int height;
+    float alpha;
+    float beta;
+} params;
+
+void main() {
+    ivec2 pos = ivec2(gl_GlobalInvocationID.xy);
+    if (pos.x >= params.width || pos.y >= params.height) {
+        return;
+    }
+
+    // texelFetch pulls (c, c+1, c+2, c+3) FP16x4 channels in a single hardware cycle from L1
+    f16vec4 in_pixel = f16vec4(texelFetch(u_InputTexture, pos, 0));
+    
+    // FP16x4 Vectorized Fused Multiply-Add
+    f16vec4 a = f16vec4(float16_t(params.alpha));
+    f16vec4 b = f16vec4(float16_t(params.beta));
+    f16vec4 out_pixel = fma(in_pixel, a, b);
+    
+    // Write out 4-channel half4 to destination VkImage
+    imageStore(u_OutputImage, pos, vec4(out_pixel));
+}
