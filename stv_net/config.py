@@ -349,6 +349,46 @@ class STVNetConfig:
                 enable_segm=False,
                 use_cdn=False,
             )
+        elif v in ("large_v3", "l_v3", "l3", "v3_large", "v3_l"):
+            return cls(
+                variant="large_v3",
+                arch_version="v3",
+                custom_channels=[64, 128, 256, 448, 576],
+                custom_depths=[3, 5, 5, 3],
+                neck_channels=256,
+                num_queries=300,
+                reg_max=16,
+                p2_residual=True,
+                p2_spd=True,
+                lite_neck=True,
+                dw_cls_head=True,
+                head_channels=96,
+                o2o_grad_scale=0.25,
+                num_obj_classes=num_obj_classes,
+                num_segm_classes=num_segm_classes,
+                enable_segm=False,
+                use_cdn=False,
+            )
+        elif v in ("xlarge_v3", "x_v3", "x3", "v3_xlarge", "v3_x"):
+            return cls(
+                variant="xlarge_v3",
+                arch_version="v3",
+                custom_channels=[80, 160, 320, 576, 704],
+                custom_depths=[3, 6, 6, 3],
+                neck_channels=320,
+                num_queries=500,
+                reg_max=16,
+                p2_residual=True,
+                p2_spd=True,
+                lite_neck=True,
+                dw_cls_head=True,
+                head_channels=128,
+                o2o_grad_scale=0.25,
+                num_obj_classes=num_obj_classes,
+                num_segm_classes=num_segm_classes,
+                enable_segm=False,
+                use_cdn=False,
+            )
         elif v in ("small_v3_legacy", "s3_legacy"):
             return cls(
                 variant="small_v3",
@@ -371,7 +411,7 @@ class STVNetConfig:
             )
         else:
             raise ValueError(
-                f"Unknown STV-Net variant: {v}. Choose from: nano, micro, small, medium, large, xlarge, nano_v3, small_v3, medium_v3."
+                f"Unknown STV-Net variant: {v}. Choose from: nano, micro, small, medium, large, xlarge, nano_v3, small_v3, medium_v3, large_v3, xlarge_v3."
             )
 
     @classmethod
@@ -417,5 +457,13 @@ class STVNetConfig:
     @classmethod
     def medium_v3(cls, num_classes: int = 2, **kwargs) -> "STVNetConfig":
         return cls.get_variant("medium_v3", num_obj_classes=num_classes, num_segm_classes=num_classes, **kwargs)
+
+    @classmethod
+    def large_v3(cls, num_classes: int = 2, **kwargs) -> "STVNetConfig":
+        return cls.get_variant("large_v3", num_obj_classes=num_classes, num_segm_classes=num_classes, **kwargs)
+
+    @classmethod
+    def xlarge_v3(cls, num_classes: int = 2, **kwargs) -> "STVNetConfig":
+        return cls.get_variant("xlarge_v3", num_obj_classes=num_classes, num_segm_classes=num_classes, **kwargs)
 
 

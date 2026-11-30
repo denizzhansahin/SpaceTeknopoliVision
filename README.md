@@ -103,7 +103,9 @@
 | **STVNet-Nano v2** | `1.04M` | **`2.10 MB`** | `0.2221` | `0.1028` | `0.3866` | `34.3%` | **`0 / 100`** | `15.85 FPS` | `35.20 W` |
 
 - 🖥️ **Multi-Platform Hardware Scaling:** **`54.54 FPS`** on NVIDIA RTX A5000 (`17.62 W`, `54.5 MB` peak VRAM) · **`52.64 FPS`** on 16-thread x86 ONNX · **`42.69 FPS`** on 4-thread edge CPU · **`23.89 FPS`** ONNX & **`11.81 FPS`** `.stvm` video on physical Raspberry Pi 5 (`20`-epoch on-device CPU training in **`2.35 hours`** under **`~0.86 GB`** RAM).
-- 🧠 **9-Variant Model Family (`Reka Nišava` v3 + Hybrid Neuro-Transformer v2):** `Nano v3` (`1.13M` deploy / `2.39M` train), `Small v3` (`3.92M` / `7.31M`), `Medium v3` (`~8.6M`), and Transformer `Nano v2` (`1.045M`) through `XLarge v2` (`62.90M`, `500` dynamic queries, `6`-layer MS-Deformable Decoder + Transformer LoRA).
+- 🧠 **11-Variant Model Family (`Reka Nišava` v3 + Hybrid Neuro-Transformer v2):**
+  - **v3 ("Reka Nišava" — 5 Tiers, 16-byte SIMD, P5-Pruned, NMS-Free):** `Nano v3` (`1.13M` deploy / `1.53M` train — *Verified*), `Small v3` (`3.92M` / `4.90M` — *Verified*), `Medium v3` (`6.75M` / `8.13M` — *Architecture Ready*), **`Large v3`** (`14.38M` / `17.30M`, `[64..576]` — *Architecture Ready*), **`XLarge v3`** (`23.70M` / `28.57M`, `[80..704]`, `500` queries — *Architecture Ready*).
+  - **v2 (7-Stage Hybrid Neuro-Transformer — 6 Tiers):** `Nano v2` (`1.045M`), `Micro v2` (`2.96M`), `Small v2` (`6.243M`), `Medium v2` (`18.96M`), `Large v2` (`33.55M`), and `XLarge v2` (`62.90M`, `500` dynamic queries, `6`-layer MS-Deformable Decoder + Transformer LoRA).
 
 ---
 
