@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/hero_banner_github.svg" alt="SpaceTeknopoliVision v3 — Sovereign C++20 & PyTorch Edge Vision Ecosystem" width="100%" />
+<img src="assets/hero_banner_github.svg" alt="SpaceTeknopoliVision v3 Reka Nišava — Sovereign C++20 & PyTorch Edge Vision Ecosystem" width="100%" />
 
-<br/><br/>
+<h1>SpaceTeknopoliVision v3 — "Reka Nišava"</h1>
 
 <p align="center">
   <a href="https://vision.linksphere.tr"><img src="https://img.shields.io/badge/PORTAL-vision.linksphere.tr-2563EB?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portal" /></a>
