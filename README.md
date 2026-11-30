@@ -1,92 +1,153 @@
-# SpaceTeknopoliVision (STV v3)
+<div align="center">
 
-**Sovereign C++20 & PyTorch Computer Vision Ecosystem for Edge Hardware and Dense Field Scenes**
+<img src="assets/hero_banner_github.svg" alt="SpaceTeknopoliVision v3 — Sovereign C++20 & PyTorch Edge Vision Ecosystem" width="100%" />
 
-[![Official Portal](https://img.shields.io/badge/Portal-vision.linksphere.tr-2563eb)](https://vision.linksphere.tr)
-[![Hugging Face Collection](https://img.shields.io/badge/Hugging%20Face-Collection-ffd21e?logo=huggingface&logoColor=000)](https://huggingface.co/collections/denizzhansahin/spaceteknopolivision)
-[![Gradio Space](https://img.shields.io/badge/Live%20Demo-Gradio%20Space-10b981)](https://huggingface.co/spaces/denizzhansahin/SpaceTeknopoliVision)
-[![License](https://img.shields.io/badge/License-STV--PRAL%20v2-7c3aed)](LICENSE)
-[![X Follow](https://img.shields.io/badge/X-@spaceteknopoli-000000?logo=x)](https://x.com/spaceteknopoli)
+<br/><br/>
+
+[![Official Portal](https://img.shields.io/badge/PORTAL-vision.linksphere.tr-2563EB?style=for-the-badge&logo=cloudflare&logoColor=white)](https://vision.linksphere.tr)
+[![Hugging Face Collection](https://img.shields.io/badge/HUGGING_FACE-Collection-F59E0B?style=for-the-badge&logo=huggingface&logoColor=111827)](https://huggingface.co/collections/denizzhansahin/spaceteknopolivision)
+[![Model Zoo](https://img.shields.io/badge/MODELS-STVNet_v3_Zoo-8B5CF6?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/denizzhansahin/SpaceTeknopoliVision)
+[![Dataset](https://img.shields.io/badge/DATASET-FirstDataset_v3-10B981?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/datasets/denizzhansahin/SpaceTeknopoliVision-FirstDataset)
+[![Gradio Space](https://img.shields.io/badge/LIVE_DEMO-Gradio_Space-EC4899?style=for-the-badge&logo=gradio&logoColor=white)](https://huggingface.co/spaces/denizzhansahin/SpaceTeknopoliVision)
+
+[![License](https://img.shields.io/badge/LICENSE-STV--PRAL_v2-E11D48?style=flat-square)](LICENSE)
+[![C++20 Core](https://img.shields.io/badge/CORE-C++20_NEON_%2F_AVX2-0EA5E9?style=flat-square)](#-5-pillar-sovereign-architecture)
+[![Tests](https://img.shields.io/badge/TESTS-813_Passing-10B981?style=flat-square)](#-verified-stv-net-v3-performance-highlights)
+[![Raspberry Pi 5](https://img.shields.io/badge/HARDWARE-Raspberry_Pi_5_Verified-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)](#-visual-field-showcase--diagnostics)
+[![X Follow](https://img.shields.io/badge/X-@spaceteknopoli-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/spaceteknopoli)
+[![YouTube](https://img.shields.io/badge/YouTube-@SpaceTeknopoli-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@SpaceTeknopoli)
+[![Instagram](https://img.shields.io/badge/Instagram-@spaceteknopoli-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/spaceteknopoli/)
+
+<p>
+  <strong>SpaceTeknopoliVision (STV v3)</strong> is an end-to-end computer vision platform engineered from scratch in <strong>C++20</strong> and <strong>PyTorch</strong> with <strong>zero external classic vision library dependencies</strong> — built for physical <strong>Raspberry Pi 5</strong> edge hardware, dense agricultural canopies, and encrypted <code>.stvm</code> deployment.
+</p>
+
+<p>
+  <a href="https://vision.linksphere.tr">🌐 23 Trilingual Guides (TR · EN · SR)</a> •
+  <a href="https://huggingface.co/spaces/denizzhansahin/SpaceTeknopoliVision">🍓 Try Live Browser Demo</a> •
+  <a href="https://huggingface.co/denizzhansahin/SpaceTeknopoliVision">📦 Download Weights</a> •
+  <a href="https://vision.linksphere.tr/benchmarks">📊 Interactive Benchmarks</a>
+</p>
+
+</div>
 
 ---
 
-## Overview
+## 🏗️ 5-Pillar Sovereign Architecture
 
-**SpaceTeknopoliVision (STV)** is an end-to-end computer vision platform engineered in **C++20** and **PyTorch** with zero external classic vision library dependencies. Designed for constrained edge devices (including physical Raspberry Pi 5), agricultural greenhouses, and real-time embedded deployments, STV unifies hardware-level SIMD preprocessing, custom neural detection, 42 deterministic native CV operators, and encrypted binary model delivery.
+<div align="center">
+  <img src="assets/pillars_arch.svg" alt="SpaceTeknopoliVision 5-Pillar Architecture" width="100%" />
+</div>
 
-### Official Links
-- **Web Portal & 23 Trilingual Guides (TR · EN · SR):** [https://vision.linksphere.tr](https://vision.linksphere.tr)
-- **Hugging Face Collection:** [https://huggingface.co/collections/denizzhansahin/spaceteknopolivision](https://huggingface.co/collections/denizzhansahin/spaceteknopolivision)
-- **Hugging Face Model Card:** [https://huggingface.co/denizzhansahin/SpaceTeknopoliVision](https://huggingface.co/denizzhansahin/SpaceTeknopoliVision)
-- **Hugging Face Dataset:** [https://huggingface.co/datasets/denizzhansahin/SpaceTeknopoliVision-FirstDataset](https://huggingface.co/datasets/denizzhansahin/SpaceTeknopoliVision-FirstDataset)
-- **Hugging Face Interactive Gradio Space:** [https://huggingface.co/spaces/denizzhansahin/SpaceTeknopoliVision](https://huggingface.co/spaces/denizzhansahin/SpaceTeknopoliVision)
-
----
-
-## Architectural Pillars
-
-| Pillar | Layer | Highlights |
+| Pillar | Layer | Core Capabilities |
 | :--- | :--- | :--- |
-| **STV** | Unified Ecosystem | End-to-end C++20 + PyTorch training, export, security, and edge runtime (`813` tests) |
-| **STV-Net** | Neural Architecture (`v2 → v3`) | `RepConv` / `DWRepBlock` algebraic `fuse()`, `SPDConvP2ToP3` small-object slicing, `STVBiFPNLite`, NMS-Free `DualAssignHead` (`o2o`), `CWD + Logit/DFL` knowledge distillation |
-| **STV-CV** | Native Vision Engine | `42` deterministic C++20 operators (`stv.cv.*.v1`) across 6 canonical domains (Geometry, Filtering, Segmentation, Color, Motion, PDE/Spectral) |
-| **FusedISP** | SIMD Preprocessing | Single-pass ARM NEON / x86 AVX2 resize + letterbox + normalize (`~0.46 ms` for `1080p → 640p`), `64-byte` `ArenaPool`, zero-copy `DLPack`, `MemoryGatekeeper` |
-| **`.stvm`** | Encrypted Edge Format | `128-byte` header zero-copy `mmap` container (`FP16: 2.18 MB`, `INT8: 1.38 MB`) + optional `AES-256-GCM AEAD` encryption |
+| **🟦 STV** | Unified Ecosystem | End-to-end C++20 + PyTorch training, export, security, and edge runtime (`31+` CLI commands · `813` passing tests) |
+| **🟪 STV-Net** | Neural Architecture (`v2 → v3`) | `RepConv` / `DWRepBlock` algebraic `fuse()`, lossless `SPDConvP2ToP3` small-object slicing, `STVBiFPNLite`, NMS-Free `DualAssignHead` (`o2o`), `CWD + Logit/DFL` knowledge distillation |
+| **🟩 STV-CV** | Native Vision Engine | `42` deterministic C++20 operators (`stv.cv.*.v1`) across 6 canonical domains (Geometry, Filtering, Segmentation, Color, Motion, PDE/Spectral) |
+| **🩵 FusedISP** | SIMD Preprocessing | Single-pass ARM NEON / x86 AVX2 resize + letterbox + normalize (`~0.46 ms` for `1080p → 640p`), `64-byte` aligned `ArenaPool`, zero-copy `DLPack`, live RSS `MemoryGatekeeper` |
+| **🟧 `.stvm`** | Encrypted Edge Format | `128-byte` header zero-copy `mmap` container (`FP16: 2.18 MB`, `INT8: 1.38 MB`) + optional `AES-256-GCM AEAD` weight encryption |
 
 ---
 
-## Verification Scope (Scientific Transparency)
+## 📸 Visual Field Showcase & Diagnostics
 
-- **Officially Verified (through v3):** **Object Detection** — evaluated on `100` unseen field images (`seed=42`, `4,010` ground-truth objects), ONNX 4T/16T CPU inference, `2×2` tiling ablation, and physical Raspberry Pi 5 on-device CPU training & live inference.
-- **Community Preview (Openly Shared for Testing):** Instance segmentation, spatial robotic intelligence (`SpatialSession`, SLAM, Vision-RAG), temporal state cache (`TFC/TSC`), monocular depth, OCR, anomaly detection, open-vocabulary detection, pose, and optional read-only `mcp/` bridge.
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/agroalert_pi5_edge.jpg" alt="Physical Raspberry Pi 5 Edge Field Deployment" width="100%" />
+      <br/><sub><strong>Physical Raspberry Pi 5 Edge Field Stack</strong> — 23.89 FPS ONNX · 2.35h on-device CPU training</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/stv_optical_stack.jpg" alt="STV Optical Stack & Native Vision Pipeline" width="100%" />
+      <br/><sub><strong>Sovereign Optical &amp; Native Vision Pipeline</strong> — FusedISP NEON/AVX2 → STV-Net v3 → STV-CV</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/scene01_nano_v3.jpg" alt="STVNet-Nano v3 Dense Canopy Detection" width="100%" />
+      <br/><sub><strong>Dense Canopy Detection (STVNet-Nano v3 KD)</strong> — 61.4% recall under heavy leaf occlusion · 0 zero-det</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/pi5_test1.jpg" alt="Raspberry Pi 5 Unseen Field Detection" width="100%" />
+      <br/><sub><strong>Raspberry Pi 5 Unseen Test Evaluation</strong> — 4 growth stages (Buds · Flowers · Unripe · raspberry)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/nano_v3_results.png" alt="STVNet-Nano v3 KD 100-Epoch Convergence" width="100%" />
+      <br/><sub><strong>STVNet-Nano v3 (KD) 100-Epoch Training Curves</strong></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/nano_v3_confusion_matrix.png" alt="STVNet-Nano v3 Normalized Confusion Matrix" width="100%" />
+      <br/><sub><strong>Normalized 4-Class Confusion Matrix</strong></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Verified STV-Net v3 Performance Highlights
+## 📊 Verified STV-Net v3 Performance Highlights
+
+> **Scientific Transparency:** Through **v3**, **Object Detection** is officially verified across `100` unseen field images (`seed=42`, `4,010` GT objects), ONNX 4T/16T CPU inference, `2×2` tiling ablation, and physical Raspberry Pi 5 on-device training & inference. Instance segmentation, spatial robotic intelligence (`SpatialSession`, SLAM, Vision-RAG), `TFC/TSC`, monocular depth, OCR, anomaly detection, open-vocabulary, pose, and optional read-only `mcp/` bridge are openly shared as **Community Preview**.
 
 | Model | Deploy Size | Test `mAP@50` | `F1` (`conf=0.25`) | Dense Canopy Recall (`≥15 GT`) | Zero-Det Failures | Isolated CPU FPS | GPU Power |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **STVNet-Nano v3 (KD)** | **2.18 MB** | 0.6374 | **0.5282** | **61.4%** | **0 / 100** | **31.99 FPS** | **17.62 W** |
-| **STVNet-Small v3** | 7.50 MB | 0.6373 | 0.4687 | 39.8% | 1 / 100 | 6.43 FPS | 22.84 W |
-| **STVNet-Nano v3 (Pi 5 Train)** | **2.18 MB** | 0.5621 | 0.4227 | 46.9% | **0 / 100** | **31.99 FPS** | 17.62 W |
+| **STVNet-Nano v3 (KD)** | **`2.18 MB`** | `0.6374` | **`0.5282`** | **`61.4%`** | **`0 / 100`** | **`31.99 FPS`** | **`17.62 W`** |
+| **STVNet-Small v3** | `7.50 MB` | `0.6373` | `0.4687` | `39.8%` | `1 / 100` | `6.43 FPS` | `22.84 W` |
+| **STVNet-Nano v3 (Pi 5 Train)** | **`2.18 MB`** | `0.5621` | `0.4227` | `46.9%` | **`0 / 100`** | **`31.99 FPS`** | **`17.62 W`** |
 
-- **Physical Raspberry Pi 5 On-Device Training:** `20` epochs completed directly on ARM Cortex-A76 CPU in **`2.35 hours`** under **`~0.86 GB`** peak RAM (`ActiveMemoryGovernor` + step-level resume).
-- **Edge ONNX Throughput:** `42.69 FPS` (`23.4 ms`, 4-thread FP32 @ 640 server-edge) · `23.89 FPS` ONNX on Pi 5 · `11.81 FPS` live `.stvm` video on Pi 5.
+- 🍓 **Physical Raspberry Pi 5 On-Device Training:** `20` epochs completed directly on ARM Cortex-A76 CPU in **`2.35 hours`** under **`~0.86 GB`** peak RAM (`ActiveMemoryGovernor` + step-level resume).
+- ⚡ **Edge ONNX Throughput:** **`42.69 FPS`** (`23.4 ms`, 4-thread FP32 @ 640 server-edge) · **`23.89 FPS`** ONNX on Pi 5 · **`11.81 FPS`** live `.stvm` video on Pi 5.
 
 ---
 
-## Installation & Quick Start
+## ⚡ Quick Start & Installation
 
-### Python SDK (`stv_net`)
+<details open>
+<summary><strong>🐍 Python SDK (`stv_net`) + Pretrained Weights from Hugging Face</strong></summary>
+
 ```bash
 git clone https://github.com/denizzhansahin/SpaceTeknopoliVision.git
 cd SpaceTeknopoliVision
 pip install -e .
 ```
 
-### C++20 Native Core (`core_cpp`)
+```python
+from huggingface_hub import hf_hub_download
+from stv_net import STVMPredictor, STVONNXPredictor
+
+# Native zero-copy .stvm runtime (2.18 MB FP16)
+stvm_file = hf_hub_download("denizzhansahin/SpaceTeknopoliVision", "weights/stvnet_nano_v3_kd.stvm")
+predictor = STVMPredictor(stvm_file, conf_thresh=0.25)
+res = predictor.predict("greenhouse_frame.jpg")
+print(f"STVMPredictor detections: {res['num_detections']}")
+
+# Or ONNX Runtime (42.69 FPS @ 4T CPU / 23.89 FPS on Pi 5)
+onnx_file = hf_hub_download("denizzhansahin/SpaceTeknopoliVision", "weights/stvnet_nano_v3_kd.onnx")
+onnx_pred = STVONNXPredictor(onnx_file, conf_thresh=0.25)
+onnx_res = onnx_pred.predict("greenhouse_frame.jpg")
+print(f"ONNX detections: {onnx_res['num_detections']}")
+```
+
+</details>
+
+<details>
+<summary><strong>⚙️ Native C++20 Core (`core_cpp` — NEON / AVX2)</strong></summary>
+
 ```bash
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
+ctest --test-dir build --output-on-failure
 ```
 
-### Python Inference Example
-```python
-from stv_net import STVMPredictor, STVONNXPredictor
+</details>
 
-# Native .stvm runtime
-predictor = STVMPredictor("weights/stvnet_nano_v3_kd.stvm", conf_threshold=0.25)
-detections = predictor.predict("greenhouse_frame.jpg")
-print(f"Detections: {len(detections)}")
+<details>
+<summary><strong>📂 Repository Structure</strong></summary>
 
-# Or ONNX Runtime
-onnx_pred = STVONNXPredictor("weights/stvnet_nano_v3_kd.onnx", conf_threshold=0.25)
-onnx_dets = onnx_pred.predict("greenhouse_frame.jpg")
-```
-
-### Repository Structure
 ```text
 SpaceTeknopoliVision/
+├── assets/             # Crisp SVG architecture banners & verified field visuals
 ├── core_cpp/           # Sovereign C++20 core, FusedISP (NEON/AVX2), 42 STV-CV operators, compiler & memory
 ├── stv_net/            # PyTorch STVNet v2/v3 architectures, trainer, KD, .stvm & ONNX predictors
 ├── cmake/              # CMake build toolchain modules
@@ -100,29 +161,35 @@ SpaceTeknopoliVision/
 └── LICENSE             # STV-PRAL v2 (Denizhan Şahin)
 ```
 
+</details>
+
 ---
 
-## License (`STV-PRAL v2`)
+## ⚖️ License (`STV-PRAL v2`)
 
 Copyright © 2026 **Denizhan Şahin**. All Rights Reserved.
 
 | Usage Type | Status | Condition |
 | :--- | :---: | :--- |
-| **Personal Learning & Hobby Projects** | Permitted (Free) | Non-commercial only; attribution required |
-| **Student Projects, Coursework & Portfolios** | Permitted (Free) | Non-commercial only; attribution required |
-| **Academic Papers, Theses, Preprints (arXiv / IEEE / etc.)** | **Prior Written Permission Required** | Written approval from Denizhan Şahin |
-| **Commercial Use, SaaS, OEM & Enterprise** | **Prior Written Permission Required** | Separate written commercial license |
-| **Governing Law & Jurisdiction** | **Republic of Türkiye** | Primary priority before Courts & Execution Offices of the Republic of Türkiye |
+| **Personal Learning & Hobby Projects** | ✅ Permitted (Free) | Non-commercial only · Attribution required |
+| **Student Projects, Coursework & Portfolios** | ✅ Permitted (Free) | Non-commercial only · Attribution required |
+| **Academic Papers, Theses, Preprints (arXiv / IEEE / etc.)** | 🔒 **Prior Written Permission Required** | Written approval from Denizhan Şahin |
+| **Commercial Use, SaaS, OEM & Enterprise** | 🔒 **Prior Written Permission Required** | Separate written commercial license |
+| **Governing Law & Primary Jurisdiction** | 🇹🇷 **Republic of Türkiye** | Courts & Execution Offices of the Republic of Türkiye |
 
 See [`LICENSE`](LICENSE) for full official English and Turkish terms.
 
 ---
 
-## Contact & Social Channels
+## 📬 Contact & Official Channels
 
-- **Author:** Denizhan Şahin ([denizhansahin.com](https://www.denizhansahin.com))
-- **Official Portal:** [https://vision.linksphere.tr](https://vision.linksphere.tr)
-- **Email:** `denizhan@linksphere.tr` · `mobilhaber@gmail.com`
-- **X (Fastest Contact):** [@spaceteknopoli](https://x.com/spaceteknopoli)
-- **YouTube:** [@SpaceTeknopoli](https://www.youtube.com/@SpaceTeknopoli)
-- **Instagram:** [@spaceteknopoli](https://www.instagram.com/spaceteknopoli/)
+<div align="center">
+
+[![Portal](https://img.shields.io/badge/Web_Portal-vision.linksphere.tr-2563EB?style=for-the-badge)](https://vision.linksphere.tr)
+[![X](https://img.shields.io/badge/Fastest_Contact-@spaceteknopoli-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/spaceteknopoli)
+[![YouTube](https://img.shields.io/badge/YouTube-@SpaceTeknopoli-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SpaceTeknopoli)
+[![Instagram](https://img.shields.io/badge/Instagram-@spaceteknopoli-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/spaceteknopoli/)
+
+**Author:** Denizhan Şahin ([denizhansahin.com](https://www.denizhansahin.com)) · **Email:** `denizhan@linksphere.tr` · `mobilhaber2025@gmail.com`
+
+</div>
