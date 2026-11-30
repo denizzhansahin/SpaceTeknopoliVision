@@ -5,7 +5,7 @@
 <br/><br/>
 
 [![Official Portal](https://img.shields.io/badge/PORTAL-vision.linksphere.tr-2563EB?style=for-the-badge&logo=cloudflare&logoColor=white)](https://vision.linksphere.tr)
-[![Hugging Face Collection](https://img.shields.io/badge/HUGGING_FACE-Collection-F59E0B?style=for-the-badge&logo=huggingface&logoColor=111827)](https://huggingface.co/collections/denizzhansahin/spaceteknopolivision)
+[![Hugging Face Collection](https://img.shields.io/badge/HUGGING_FACE-Collection-F59E0B?style=for-the-badge&logo=huggingface&logoColor=111827)](https://huggingface.co/collections/denizzhansahin/spaceteknopolivision-6b0d317569a986c8d1e3f600)
 [![Model Zoo](https://img.shields.io/badge/MODELS-STVNet_v3_Zoo-8B5CF6?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/denizzhansahin/SpaceTeknopoliVision)
 [![Dataset](https://img.shields.io/badge/DATASET-FirstDataset_v3-10B981?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/datasets/denizzhansahin/SpaceTeknopoliVision-FirstDataset)
 [![Gradio Space](https://img.shields.io/badge/LIVE_DEMO-Gradio_Space-EC4899?style=for-the-badge&logo=gradio&logoColor=white)](https://huggingface.co/spaces/denizzhansahin/SpaceTeknopoliVision)
