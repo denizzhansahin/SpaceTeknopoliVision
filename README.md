@@ -4,19 +4,23 @@
 
 <br/><br/>
 
-[![Official Portal](https://img.shields.io/badge/PORTAL-vision.linksphere.tr-2563EB?style=for-the-badge&logo=cloudflare&logoColor=white)](https://vision.linksphere.tr)
-[![Hugging Face Collection](https://img.shields.io/badge/HUGGING_FACE-Collection-F59E0B?style=for-the-badge&logo=huggingface&logoColor=111827)](https://huggingface.co/collections/denizzhansahin/spaceteknopolivision-6b0d317569a986c8d1e3f600)
-[![Model Zoo](https://img.shields.io/badge/MODELS-STVNet_v3_Zoo-8B5CF6?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/denizzhansahin/SpaceTeknopoliVision)
-[![Dataset](https://img.shields.io/badge/DATASET-FirstDataset_v3-10B981?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/datasets/denizzhansahin/SpaceTeknopoliVision-FirstDataset)
-[![Gradio Space](https://img.shields.io/badge/LIVE_DEMO-Gradio_Space-EC4899?style=for-the-badge&logo=gradio&logoColor=white)](https://huggingface.co/spaces/denizzhansahin/SpaceTeknopoliVision)
+<p align="center">
+  <a href="https://vision.linksphere.tr"><img src="https://img.shields.io/badge/PORTAL-vision.linksphere.tr-2563EB?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portal" /></a>
+  <a href="https://huggingface.co/collections/denizzhansahin/spaceteknopolivision-6b0d317569a986c8d1e3f600"><img src="https://img.shields.io/badge/HUGGING_FACE-Collection-F59E0B?style=for-the-badge&logo=huggingface&logoColor=111827" alt="Collection" /></a>
+  <a href="https://huggingface.co/denizzhansahin/SpaceTeknopoliVision"><img src="https://img.shields.io/badge/MODELS-STVNet_v3_Zoo-8B5CF6?style=for-the-badge&logo=huggingface&logoColor=white" alt="Models" /></a>
+  <a href="https://huggingface.co/datasets/denizzhansahin/SpaceTeknopoliVision-FirstDataset"><img src="https://img.shields.io/badge/DATASET-FirstDataset_v3-10B981?style=for-the-badge&logo=huggingface&logoColor=white" alt="Dataset" /></a>
+  <a href="https://huggingface.co/spaces/denizzhansahin/SpaceTeknopoliVision"><img src="https://img.shields.io/badge/LIVE_DEMO-Gradio_Space-EC4899?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio Space" /></a>
+</p>
 
-[![License](https://img.shields.io/badge/LICENSE-STV--PRAL_v2-E11D48?style=flat-square)](LICENSE)
-[![C++20 Core](https://img.shields.io/badge/CORE-C++20_NEON_%2F_AVX2-0EA5E9?style=flat-square)](#-5-pillar-sovereign-architecture)
-[![Tests](https://img.shields.io/badge/TESTS-813_Passing-10B981?style=flat-square)](#-verified-stv-net-v3-performance-highlights)
-[![Raspberry Pi 5](https://img.shields.io/badge/HARDWARE-Raspberry_Pi_5_Verified-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)](#-visual-field-showcase--diagnostics)
-[![X Follow](https://img.shields.io/badge/X-@spaceteknopoli-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/spaceteknopoli)
-[![YouTube](https://img.shields.io/badge/YouTube-@SpaceTeknopoli-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@SpaceTeknopoli)
-[![Instagram](https://img.shields.io/badge/Instagram-@spaceteknopoli-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/spaceteknopoli/)
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-STV--PRAL_v2-E11D48?style=flat-square" alt="License" /></a>
+  <a href="#-5-pillar-sovereign-architecture"><img src="https://img.shields.io/badge/CORE-C++20_NEON_%2F_AVX2-0EA5E9?style=flat-square" alt="C++20" /></a>
+  <a href="#-verified-stv-net-v3-performance-highlights"><img src="https://img.shields.io/badge/TESTS-813_Passing-10B981?style=flat-square" alt="Tests" /></a>
+  <a href="#-visual-field-showcase--diagnostics"><img src="https://img.shields.io/badge/HARDWARE-Raspberry_Pi_5_Verified-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white" alt="Pi 5" /></a>
+  <a href="https://x.com/spaceteknopoli"><img src="https://img.shields.io/badge/X-@spaceteknopoli-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.youtube.com/@SpaceTeknopoli"><img src="https://img.shields.io/badge/YouTube-@SpaceTeknopoli-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/spaceteknopoli/"><img src="https://img.shields.io/badge/Instagram-@spaceteknopoli-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
 <p>
   <strong>SpaceTeknopoliVision (STV v3)</strong> is an end-to-end computer vision platform engineered from scratch in <strong>C++20</strong> and <strong>PyTorch</strong> with <strong>zero external classic vision library dependencies</strong> — built for physical <strong>Raspberry Pi 5</strong> edge hardware, dense agricultural canopies, and encrypted <code>.stvm</code> deployment.
