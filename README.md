@@ -23,6 +23,10 @@
   <a href="https://www.instagram.com/spaceteknopoli/"><img src="https://img.shields.io/badge/Instagram-@spaceteknopoli-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
+<p align="center">
+  <a href="https://www.producthunt.com/products/spaceteknopolivision-reka-nisava?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-spaceteknopolivision-reka-nisava" target="_blank" rel="noopener noreferrer"><img alt="SpaceTeknopoliVision (Reka Nišava) - Zero-dependency C++20 SIMD + PyTorch Edge AI vision engine | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1338390&amp;theme=light&amp;t=1796119352955" /></a>
+</p>
+
 <p>
   <strong>SpaceTeknopoliVision v3 ("Reka Nišava")</strong> is a sovereign, multi-platform computer vision ecosystem engineered from scratch in <strong>C++20</strong> and <strong>PyTorch</strong> with <strong>zero external classic vision library dependencies</strong> — scaling from NVIDIA RTX workstations and multi-core Linux/Windows/macOS x86 servers to physical <strong>Raspberry Pi 5</strong> and embedded ARM64 hardware. Named <em>Reka Nišava</em> after the Nišava River in Niš, Serbia, where the core engine was written.
 </p>
