@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="SpaceTeknopoliVision Reka Nišava">
+  <defs>
+    <!-- Exact vision.linksphere.tr Light-Mode 5-Color Brand Spectrum (.text-gradient-flow) -->
+    <linearGradient id="stvLightSpectrum" x1="0%" y1="15%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="26%" stop-color="#7C3AED" />
+      <stop offset="52%" stop-color="#DB2777" />
+      <stop offset="76%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+
+    <!-- Exact vision.linksphere.tr Dark-Mode Luminous 5-Color Spectrum (.dark .text-gradient-flow) -->
+    <linearGradient id="stvDarkSpectrum" x1="0%" y1="15%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="26%" stop-color="#A78BFA" />
+      <stop offset="52%" stop-color="#F472B6" />
+      <stop offset="76%" stop-color="#FB923C" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+  </defs>
+  <g id="wordmark">
+    <text x="512" y="486" text-anchor="middle" fill="url(#stvLightSpectrum)" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="-2.8">SpaceTeknopoliVision</text>
+    <text x="512" y="592" text-anchor="middle" fill="url(#stvLightSpectrum)" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="600" letter-spacing="2.4">Reka Nišava</text>
+  </g>
+</svg>
